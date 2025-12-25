@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn React Router",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "Connect REST API",
+      "completed": false
+    }
+  ]
+}
